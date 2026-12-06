@@ -1,3 +1,12 @@
 # E1-v1 事件表：只填 BLS / 美联储官网核对过的日期。美东当地时间。
 # CPI、NFP 一般 08:30；FOMC 填声明日 14:00。无利率决议的会议（如 2027-10 战略会）不填。
 date_et,time_et,type,source
+2026-12-09,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-01-27,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-03-17,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-04-28,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-06-09,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-07-28,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-09-15,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+2027-11-17,14:00,FOMC,federalreserve.gov fomccalendars (2026-11-18 更新)
+# 2027-10-26/27 为货币政策战略会，无利率决议，按预注册不计入。CPI/NFP 待从 bls.gov 核对后补入。
